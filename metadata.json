@@ -1,0 +1,6 @@
+{
+  "name": "FaceVault",
+  "description": "Offline, privacy-first face swap studio with 100% on-device processing and zero cloud or Firebase backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
